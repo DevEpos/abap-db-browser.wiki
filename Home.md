@@ -1,1 +1,3 @@
-Welcome to the ABAP DB Browser wiki
+## Welcome to the ABAP DB Browser wiki
+
+[[Installation]]
