@@ -6,8 +6,9 @@
    [[images/ddic-activation-errors.png]]
    2) Continue with `ENTER`
 3) Activate objects when the dialog appears  
-   1) [[images/activate-objects.png]]
-   2) Result from *Activate Objects*  
+   1) Activate them regardless of errors  
+      [[images/activate-objects.png]]
+   1) Result from *Activate Objects*  
       [[images/activation-errors.png]]
 4) As some DDIC object are now still in status *New* or *Inactive* they have to be activated manually. This can be done with the Report `RADMASG0_C3`  
    1) [[images/mass-activation-selscreen.png]]  
