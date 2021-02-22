@@ -11,9 +11,9 @@
    1) Result from *Activate Objects*  
       [[images/activation-errors.png]]
 4) As some DDIC object are now still in status *New* or *Inactive* they have to be activated manually. This can be done with the Report `RADMASG0_C3`  
-   1) [[images/mass-activation-selscreen.png]]  
-      The following Flags should be changed  
+   1) The following Flags should be changed  
       - [ ] Authority Check
-      - [X] Force Activation
+      - [X] Force Activation  
+      [[images/mass-activation-selscreen.png]]  
    2) Choose objects to be activated via *Direct Objects* button on the screen  
       [[images/mass-acivation-obj-selection.png]]
