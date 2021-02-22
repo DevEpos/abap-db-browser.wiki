@@ -1,6 +1,18 @@
 ## Installation instructions
 
 1) Pull via [abapGit](https://github.com/abapGit/abapGit#abapGit)
-2) Ignore DDIC activation errors  
+2) Ignore DDIC activation errors
+   1) Due to some dependencies there a several DDIC objects which cannot be activated  
    [[images/ddic-activation-errors.png]]
-3) 
+   2) Continue with `ENTER`
+3) Activate objects when the dialog appears  
+   1) [[images/activate-objects.png]]
+   2) Result from *Activate Objects*  
+      [[images/activation-errors.png]]
+4) As some DDIC object are now still in status *New* or *Inactive* they have to be activated manually. This can be done with the Report `RADMASG0_C3`  
+   1) [[images/mass-activation-selscreen.png]]  
+      The following Flags should be changed  
+      - [ ] Authority Check
+      - [X] Force Activation
+   2) Choose objects to be activated via *Direct Objects* button on the screen  
+      [[images/mass-acivation-obj-selection.png]]
