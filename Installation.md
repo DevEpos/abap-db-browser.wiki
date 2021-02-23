@@ -4,14 +4,14 @@
 
 ### Install of dependencies
 1) Install [abap-ui-toolbox](https://github.com/stockbal/abap-ui-toolbox)
-2) Install [abap-ui-toolbox](https://github.com/stockbal/abap-search-tools)  
+2) Install [abap-search-tools](https://github.com/stockbal/abap-search-tools)  
    - Choose the appropriate branch according to your system (see [Correct NW Branch](https://github.com/stockbal/abap-search-tools#choosing-the-correct-branch-for-your-system))
 
 ### Install DB Browser
 > **WARNING**: The system must be at least NW v7.50
 1) Install [abap-db-browser](https://github.com/stockbal/abap-db-browser)  
 2) Ignore DDIC activation errors
-   1) Due to some dependencies there a several DDIC objects which cannot be activated  
+   1) Due to some dependencies there are several DDIC objects which cannot be activated  
    [[images/ddic-activation-errors.png]]
    2) Continue with `ENTER`
 3) Activate objects when the dialog appears  
