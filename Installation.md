@@ -11,7 +11,7 @@
 > **WARNING**: The system must be at least NW v7.50
 1) Install [abap-db-browser](https://github.com/stockbal/abap-db-browser)  
 2) Ignore DDIC activation errors
-   1) Due to some dependencies there are several DDIC objects which cannot be activated  
+   1) Due to some dependencies to objects - which are created in a later install step - there are several DDIC objects which cannot be activated  
    [[images/ddic-activation-errors.png]]
    2) Continue with `ENTER`
 3) Activate objects when the dialog appears  
