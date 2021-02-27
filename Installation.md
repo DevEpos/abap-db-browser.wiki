@@ -27,5 +27,5 @@
    2) Choose objects to be activated via *Direct Objects* button on the screen  
       [[images/mass-activation-obj-selection.png]]
    3) Execute the activation via `F8`
-5) Check if there are still objects to be deserialized via transaction `ZABAPGIT` (or Program `ZABAPGIT_STANDALONE` depending on your abapGit installation. If it's the case that there are still some objects that are only remotely accessible, perform another pull.
+5) Check if there are still objects to be deserialized via transaction `ZABAPGIT` (or Program `ZABAPGIT_STANDALONE`) depending on your abapGit installation. If it's the case that there are still some objects that are only remotely accessible, perform another pull.
 6) The transaction `ZDBBR` aka *DB Browser* should now start without any errors
